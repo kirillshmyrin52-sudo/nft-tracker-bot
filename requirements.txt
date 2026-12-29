@@ -12,3 +12,5 @@ tonutils
 web3
 aiofiles
 loguru
+greenlet
+
